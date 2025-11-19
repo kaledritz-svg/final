@@ -1,0 +1,219 @@
+/* Game-specific styles scoped to .game-section to avoid overriding global site styles */
+@keyframes float {
+    0% { transform: translate(-50%, 0px); }
+    50% { transform: translate(-50%, 10px); }
+    100% { transform: translate(-50%, 0px); }
+}
+
+.game-section .video-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 60vh;
+    margin: 0 auto;
+    position: relative;
+    color: #eee;
+    width: 100%;
+}
+
+.game-section .canvas-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    position: relative;
+}
+
+.game-section #pong {
+    border: 5px solid rgba(255,255,255,0.12);
+    display: block;
+    margin: 0 auto;
+    position: relative;
+    background: rgba(0,0,0,0.55);
+    border-radius: 8px;
+    max-width: 90vw;
+    height: auto;
+}
+
+.game-section .start-screen {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.85);
+    color: #e8e6fa;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 1rem;
+    text-align: center;
+    z-index: 50;
+}
+
+.game-section .start-screen h1 {
+    font-size: 2.4rem;
+    margin-bottom: 12px;
+    color: #e8e6fa;
+    text-shadow: 0 0 12px #6B66C5, 0 0 20px #6B66C5;
+}
+
+.game-section .start-screen p {
+    font-size: 1rem;
+    margin-bottom: 12px;
+    color: #e8e6fa;
+    text-shadow: 0 0 4px #e8e6fa;
+}
+
+.game-section #spaceship {
+    width: 120px;
+    height: auto;
+    position: absolute;
+    top: 12%;
+    left: 50%;
+    transform: translateX(-50%);
+    animation: float 3s ease-in-out infinite;
+    z-index: 51;
+}
+
+.game-section .difficulty-selection {
+    margin-bottom: 18px;
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.game-section .difficulty-button {
+    background-color: #2F2975;
+    color: #e8e6fa;
+    padding: 10px 16px;
+    border: 2px solid #6B66C5;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: background-color 0.25s ease, transform 0.1s ease, box-shadow 0.25s ease;
+    box-shadow: 0 0 8px rgba(107, 102, 197, 0.35);
+}
+
+.game-section .difficulty-button:hover {
+    background-color: #3f398e;
+    transform: translateY(-1px);
+    box-shadow: 0 0 12px rgba(107, 102, 197, 0.6);
+}
+
+.game-section .difficulty-button.active {
+    background-color: #2F2975;
+    box-shadow: 0 0 12px rgba(107, 102, 197, 0.6), 0 0 18px rgba(107, 102, 197, 0.45);
+    border-color: #a09fe8;
+}
+
+.game-section .difficulty-button.completed {
+    position: relative;
+    padding-right: 28px;
+    background-color: #0ff;
+    box-shadow: 0 0 8px rgba(0, 255, 255, 0.6), 0 0 16px rgba(0, 255, 255, 0.4);
+}
+
+.game-section .difficulty-button.completed::after {
+    content: '\2713';
+    position: absolute;
+    right: 8px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #1a1a1a;
+    font-size: 1.05rem;
+}
+
+.game-section .start-screen button {
+    background-color: #2F2975;
+    color: #e8e6fa;
+    padding: 10px 22px;
+    border: 2px solid #6B66C5;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: background-color 0.25s ease, transform 0.1s ease, box-shadow 0.25s ease;
+    box-shadow: 0 0 12px rgba(107, 102, 197, 0.5);
+}
+
+.game-section .start-screen button:hover {
+    background-color: #3f398e;
+    transform: translateY(-2px);
+    box-shadow: 0 0 16px rgba(107, 102, 197, 0.7);
+}
+
+.game-section .game-over-screen {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+    color: #eee;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2rem;
+    text-align: center;
+    display: none;
+}
+
+.game-section .game-over-screen h2 {
+    margin-bottom: 12px;
+    color: #e8e6fa;
+    text-shadow: 0 0 12px #6B66C5, 0 0 20px #6B66C5;
+}
+
+.game-section .game-over-screen p {
+    font-size: 1rem;
+    margin-bottom: 12px;
+    color: #e8e6fa;
+    text-shadow: 0 0 4px #e8e6fa;
+}
+
+.game-section .game-over-screen button {
+    background-color: #2F2975;
+    color: #e8e6fa;
+    padding: 8px 16px;
+    border: 2px solid #6B66C5;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: background-color 0.25s ease, transform 0.1s ease, box-shadow 0.25s ease;
+    margin: 0 8px;
+    box-shadow: 0 0 10px rgba(107, 102, 197, 0.4);
+}
+
+.game-section .game-over-screen button:hover {
+    background-color: #3f398e;
+    transform: translateY(-2px);
+    box-shadow: 0 0 12px rgba(107, 102, 197, 0.7);
+}
+
+.game-section #backToStartButton {
+    background-color: #1E1A4F;
+    color: #e8e6fa;
+    border: 2px solid #2F2975;
+    box-shadow: 0 0 10px rgba(47, 41, 117, 0.4);
+}
+
+.game-section #backToStartButton:hover {
+    background-color: #2F2975;
+    box-shadow: 0 0 12px rgba(47, 41, 117, 0.7);
+}
+
+@media (max-width: 768px) {
+    .game-section .start-screen h1 { font-size: 1.8rem; }
+    .game-section #spaceship { width: 90px; }
+    .game-section #pong { max-width: 95vw; }
+}
+
+@media (max-width: 420px) {
+    .game-section #pong { max-width: 95vw; }
+    .game-section .difficulty-button { padding: 8px 10px; font-size: 0.85rem; }
+    .game-section .start-screen h1 { font-size: 1.5rem; }
+}

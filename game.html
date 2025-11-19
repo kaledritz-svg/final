@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pong Game | Student Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="game.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body class="game-page">
+    <nav class="nav-menu">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="hobbies.html">Hobbies</a></li>
+            <li><a href="discover.html">Discover</a></li>
+            <li><a href="game.html">Game</a></li>
+            <li><a href="resume.html">Resume</a></li>
+            <li><a href="career-interests.html">Career Interests</a></li>
+        </ul>
+    </nav>
+    <div class="hero-section">
+        <div class="hero-background">
+            <img src="media/back.jpg" alt="Background">
+        </div>
+        <div class="hero-content">
+            <h1>Play My Game</h1>
+            <p class="subheading">A small browser Pong game — move your mouse to play.</p>
+        </div>
+    </div>
+
+    <div class="game-section">
+        <div class="video-container">
+            <div class="start-screen" id="startScreen">
+                <h1>PONG</h1>
+                <img id="spaceship" src="media/spaceship.png" alt="Spaceship">
+                <p>Use your mouse to control the left paddle.</p>
+                <div class="difficulty-selection">
+                    <button id="easyBtn" class="difficulty-button active" data-difficulty="easy">Easy</button>
+                    <button id="mediumBtn" class="difficulty-button" data-difficulty="medium">Medium</button>
+                    <button id="hardBtn" class="difficulty-button" data-difficulty="hard">Hard</button>
+                </div>
+            </div>
+
+            <div class="canvas-wrapper">
+                <canvas id="pong" width="800" height="400"></canvas>
+            </div>
+
+            <div class="game-over-screen" id="gameOverScreen">
+                <h2 id="winnerText"></h2>
+                <p id="finalScore"></p>
+                <button id="playAgainButton">Play Again</button>
+                <button id="backToStartButton">Back to Start</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/game.js"></script>
+
+    <footer>
+        <p> dritz011@d.umn.edu</p>
+    </footer>
+</body>
